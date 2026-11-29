@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.11.27
+## Updated on 2026.11.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## LLMVulDetect
