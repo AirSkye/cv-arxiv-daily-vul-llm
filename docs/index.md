@@ -2,13 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.11.30
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## LLMVulDetect
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents**|Shanquan Yang et.al.|[2612.00836](http://arxiv.org/abs/2612.00836)|null|
 |**2025-12-04**|**SoK: a Comprehensive Causality Analysis Framework for Large Language Model Security**|Wei Zhao et.al.|[2512.04841](http://arxiv.org/abs/2512.04841)|null|
 |**2025-11-28**|**Retrieval-Augmented Few-Shot Prompting Versus Fine-Tuning for Code Vulnerability Detection**|Fouad Trad et.al.|[2512.04106](http://arxiv.org/abs/2512.04106)|null|
 |**2025-12-03**|**SELF: A Robust Singular Value and Eigenvalue Approach for LLM Fingerprinting**|Hanxiu Zhang et.al.|[2512.03620](http://arxiv.org/abs/2512.03620)|null|
@@ -220,6 +221,27 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization**|Ayesha Shahzad et.al.|[2612.04270](http://arxiv.org/abs/2612.04270)|null|
+|**2026-12-02**|**Phase Transitions and Gravitational Waves from Breaking a Non-Abelian Dark Symmetry**|Joern Kersten et.al.|[2612.03636](http://arxiv.org/abs/2612.03636)|null|
+|**2026-12-01**|**A Stable Super-Orbital Clock in NGC 5907 ULX-1**|Nabil Brice et.al.|[2612.02837](http://arxiv.org/abs/2612.02837)|null|
+|**2026-12-01**|**Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug**|Xiaobo Chen et.al.|[2612.02421](http://arxiv.org/abs/2612.02421)|null|
+|**2026-12-01**|**Where Modal Logic Meets Machine Learning: Graph Neural Networks**|Antti Kuusito et.al.|[2612.02011](http://arxiv.org/abs/2612.02011)|null|
+|**2026-12-01**|**Evaluating Code Slop in Long-Horizon Coding Agents**|Shubham Gandhi et.al.|[2612.01914](http://arxiv.org/abs/2612.01914)|null|
+|**2026-12-01**|**Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?**|Yuesong Feng et.al.|[2612.01110](http://arxiv.org/abs/2612.01110)|null|
+|**2026-12-01**|**Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents**|Shanquan Yang et.al.|[2612.00836](http://arxiv.org/abs/2612.00836)|null|
+|**2026-11-30**|**Positively curved submersion metrics on $S^2\times S^2$ through Cheeger deformations**|Leonardo F. Cavenaghi et.al.|[2612.00352](http://arxiv.org/abs/2612.00352)|null|
+|**2026-11-30**|**Recurrence Strikes Back: Efficient Neural Decoding Beyond Transformers**|Rostislav Gusev et.al.|[2612.00301](http://arxiv.org/abs/2612.00301)|null|
+|**2026-11-30**|**What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage**|ZhiHong Liu et.al.|[2612.00086](http://arxiv.org/abs/2612.00086)|null|
+|**2026-11-30**|**Verifying $\varepsilon$ -Differential Privacy Bit by Bit**|Zachary Susag et.al.|[2611.41787](http://arxiv.org/abs/2611.41787)|null|
+|**2026-11-30**|**From Suspicious Signals to Crashes: Guiding Bug-Driven GUI Testing via Code-Inspired Tracing**|Mengzhuo Chen et.al.|[2611.41393](http://arxiv.org/abs/2611.41393)|null|
+|**2026-11-30**|**NavA11y: A Dynamic Analysis Approach for WCAG 2.4 Focus-Behavior Evaluation**|Abu Jafar Saifullah et.al.|[2611.41283](http://arxiv.org/abs/2611.41283)|null|
+|**2026-11-30**|**One Space, Two Views: Aligning Static and Dynamic Android Malware Analysis with Contrastive Text Embeddings for Cross-View Forensic Linking**|ElMouatez Billah Karbab et.al.|[2611.40801](http://arxiv.org/abs/2611.40801)|null|
+|**2026-11-30**|**From Code to Architecture: Responsibility Analysis and Dependency Graphs in the Inference of Architectural Patterns in Kotlin**|João Pedro Moura et.al.|[2611.40417](http://arxiv.org/abs/2611.40417)|null|
+|**2026-11-27**|**LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale**|Yucheng Huang et.al.|[2611.37105](http://arxiv.org/abs/2611.37105)|null|
+|**2026-11-27**|**ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment**|Tiantian Sun et.al.|[2611.37035](http://arxiv.org/abs/2611.37035)|null|
+|**2026-11-27**|**JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal Association**|Yongqiang Li et.al.|[2611.36899](http://arxiv.org/abs/2611.36899)|null|
+|**2026-11-26**|**SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair**|Qian Peng et.al.|[2611.35437](http://arxiv.org/abs/2611.35437)|null|
+|**2026-11-25**|**Where Call Graphs Fall Short: How Reliably Do Static Analysis Tools Capture Security-Sensitive Behavior in Android Applications?**|Islam Md Shafiqul et.al.|[2611.35272](http://arxiv.org/abs/2611.35272)|null|
 |**2026-11-25**|**What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench**|Haozhe Zhang et.al.|[2611.33943](http://arxiv.org/abs/2611.33943)|null|
 |**2026-11-24**|**Constructively Embedding Quantum Error-Correcting Codes**|Yucheng He et.al.|[2611.33389](http://arxiv.org/abs/2611.33389)|null|
 |**2026-11-24**|**MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing**|Scott Piersall et.al.|[2611.33119](http://arxiv.org/abs/2611.33119)|null|
@@ -232,7 +254,7 @@ layout: default
 |**2026-11-23**|**Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills**|Kaixuan Li et.al.|[2611.30932](http://arxiv.org/abs/2611.30932)|null|
 |**2026-11-23**|**Interrupt-Aware Static Detection of Deadlocks in Rust Operating Systems**|Yuzhi Li et.al.|[2611.30713](http://arxiv.org/abs/2611.30713)|null|
 |**2026-11-25**|**Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule Violations**|Laura Wynter et.al.|[2611.29162](http://arxiv.org/abs/2611.29162)|null|
-|**2026-11-21**|**VAPY: Circuit Optimization with Backpropagation**|Anthony Yang et.al.|[2611.28554](http://arxiv.org/abs/2611.28554)|null|
+|**2026-11-27**|**VAPY: Circuit Optimization with Backpropagation**|Anthony Yang et.al.|[2611.28554](http://arxiv.org/abs/2611.28554)|null|
 |**2026-11-19**|**How Far Can LLMs Go in Generating Android Lint Checks from Natural Language?**|Moshood A. Fakorede et.al.|[2611.28159](http://arxiv.org/abs/2611.28159)|null|
 |**2026-11-20**|**Testing for Coordination Failures in Cooperative Multi-Agent Reinforcement Learning**|Dennis Gross et.al.|[2611.27368](http://arxiv.org/abs/2611.27368)|null|
 |**2026-11-19**|**Geometric formulation of the orbital magnetic susceptibility of periodic insulators**|J. W. F. Venderbos et.al.|[2611.26356](http://arxiv.org/abs/2611.26356)|null|
@@ -240,6 +262,7 @@ layout: default
 |**2026-11-19**|**SkillBridge: Cost-Aware Diagnosis and Repair of Cross-OS Compatibility Defects in Agent Skills**|Anjie Xu et.al.|[2611.26256](http://arxiv.org/abs/2611.26256)|null|
 |**2026-11-19**|**Hardening JavaScript Programs against LLM-Based Vulnerability Detection**|Zhenhao Tian et.al.|[2611.25718](http://arxiv.org/abs/2611.25718)|null|
 |**2026-11-19**|**Behavioral Containment: Source-to-Binary Function Matching for 1-Day Vulnerability Detection**|Yifei Yang et.al.|[2611.25394](http://arxiv.org/abs/2611.25394)|null|
+|**2026-11-18**|**LIGO-Virgo-KAGRA stochastic constraints on first-order phase transitions: A tale of priors**|S. AbdusSalam et.al.|[2611.24625](http://arxiv.org/abs/2611.24625)|null|
 |**2026-11-18**|**Mitigating fix reversal: Counterfactual constraints for function-level vulnerability detection**|Yun Bian et.al.|[2611.24489](http://arxiv.org/abs/2611.24489)|null|
 |**2026-11-17**|**ACaM: Automated Capability Modeling for Agentic AI Security**|Monika Santra et.al.|[2611.23507](http://arxiv.org/abs/2611.23507)|null|
 |**2026-11-09**|**LLMs for Software Vulnerability Prediction and Prioritization: A Review**|Faheem Ullah et.al.|[2611.23304](http://arxiv.org/abs/2611.23304)|null|
