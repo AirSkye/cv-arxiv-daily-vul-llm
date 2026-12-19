@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.15
+## Updated on 2026.12.19
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## LLMVulDetect
@@ -221,13 +221,51 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective**|Jincheng Wang et.al.|[2612.28485](http://arxiv.org/abs/2612.28485)|null|
+|**2026-12-17**|**ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio**|Ziliang Wang et.al.|[2612.28403](http://arxiv.org/abs/2612.28403)|null|
+|**2026-12-17**|**Monitorability in Multiplayer Partially Observable Stochastic Games**|Krishnendu Chatterjee et.al.|[2612.28241](http://arxiv.org/abs/2612.28241)|null|
+|**2026-12-16**|**zapOS: A Framework for OS Evolution**|Aneesh Durg et.al.|[2612.26896](http://arxiv.org/abs/2612.26896)|null|
+|**2026-12-16**|**AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents**|Saleha Muzammil et.al.|[2612.26660](http://arxiv.org/abs/2612.26660)|null|
+|**2026-12-16**|**LeakChain: Detecting Sensitive Data Leakage Across Distributed Serverless Applications**|Maryam Rostamipoor et.al.|[2612.26063](http://arxiv.org/abs/2612.26063)|null|
+|**2026-12-15**|**Precheck: Promoting Assertions to Contracts in Java**|Martin P. Robillard et.al.|[2612.25520](http://arxiv.org/abs/2612.25520)|null|
+|**2026-12-15**|**Lost in Traversals: Uncontrolled Resource Consumption in the Wild**|Shawn Rasheed et.al.|[2612.25497](http://arxiv.org/abs/2612.25497)|null|
+|**2026-12-15**|**Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios**|Fabian Konstantinidis et.al.|[2612.25028](http://arxiv.org/abs/2612.25028)|null|
+|**2026-12-15**|**Selectable In-Pointer ECC Hardening for FreeRTOS**|Luca Mannella et.al.|[2612.25002](http://arxiv.org/abs/2612.25002)|null|
+|**2026-12-14**|**VulDelta: Difference-Centric Pairwise Vulnerability Detection via Joint Role Attribution**|Wenjing Cai et.al.|[2612.23102](http://arxiv.org/abs/2612.23102)|null|
+|**2026-12-14**|**Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw**|Chijin Zhou et.al.|[2612.23098](http://arxiv.org/abs/2612.23098)|null|
+|**2026-12-14**|**VSGuard: Catching Malicious IDE Extensions via Causal Provenance and Virtual-Time Detonation**|Minh-Tien Truong et.al.|[2612.22547](http://arxiv.org/abs/2612.22547)|null|
+|**2026-12-14**|**From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing**|Asma Ben Ali et.al.|[2612.21797](http://arxiv.org/abs/2612.21797)|null|
+|**2026-12-12**|**Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack**|Md Wasiul Haque et.al.|[2612.19864](http://arxiv.org/abs/2612.19864)|null|
+|**2026-12-12**|**Right Verdict, Right Evidence: Evidence-Contract Post-Training for Vulnerability Detection**|Yihao Hu et.al.|[2612.19788](http://arxiv.org/abs/2612.19788)|null|
+|**2026-12-12**|**An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization**|Kazuma Yamasaki et.al.|[2612.19705](http://arxiv.org/abs/2612.19705)|null|
+|**2026-12-12**|**ShadowPatch: Taint-Guided Structural Evasion Against Vulnerability Detection Models**|Sabbir Rahman et.al.|[2612.19519](http://arxiv.org/abs/2612.19519)|null|
+|**2026-12-11**|**Bollobás-Scott bisections for maximum degree five**|Dmitrii Iarochkin et.al.|[2612.19394](http://arxiv.org/abs/2612.19394)|null|
+|**2026-12-11**|**Prototype Development and Initial Evaluation of an AST-Based Tool for Detecting the Year 2038 Problem**|Makoto Matsushita et.al.|[2612.18319](http://arxiv.org/abs/2612.18319)|null|
+|**2026-12-11**|**NLstep - an Open Source tool for simulating structural dynamic contact problems**|Malte Krack et.al.|[2612.18199](http://arxiv.org/abs/2612.18199)|null|
+|**2026-12-10**|**Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static Security Analysis and LLM Selectors in CI**|Mehzabin Sadat Aothoi et.al.|[2612.17523](http://arxiv.org/abs/2612.17523)|null|
+|**2026-12-17**|**When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents**|Xinhua Xiao et.al.|[2612.16477](http://arxiv.org/abs/2612.16477)|null|
+|**2026-12-09**|**The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level SBOMs Are Not Enough**|Peter Mandl et.al.|[2612.14705](http://arxiv.org/abs/2612.14705)|null|
+|**2026-12-09**|**Which Rules Govern Which Actions: Specification Modeling of Agent Skills**|Xiaokun Luan et.al.|[2612.14628](http://arxiv.org/abs/2612.14628)|null|
+|**2026-12-09**|**When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code**|Zhenhao Tian et.al.|[2612.14384](http://arxiv.org/abs/2612.14384)|null|
+|**2026-12-08**|**JSIR: A Reversible Intermediate Representation for JavaScript Analysis and Transformation**|Zhixun Tan et.al.|[2612.14022](http://arxiv.org/abs/2612.14022)|null|
+|**2026-12-08**|**Evaluating Multilingual Sycophancy in Frontier Large Language Models**|Sahiti Chebolu et.al.|[2612.13262](http://arxiv.org/abs/2612.13262)|null|
+|**2026-12-08**|**A Fix Is a Specification: Synthesizing Vulnerability Detection Rules with Provable Alert Bounds**|Ruitao Feng et.al.|[2612.12464](http://arxiv.org/abs/2612.12464)|null|
+|**2026-12-08**|**A Typestate-Guided Agent with Multi-Dimensional Kernel Knowledge for Cost-Effective Bug Detection**|Tuo Li et.al.|[2612.12419](http://arxiv.org/abs/2612.12419)|null|
+|**2026-12-07**|**Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching**|Zhipeng Xue et.al.|[2612.10160](http://arxiv.org/abs/2612.10160)|null|
+|**2026-12-05**|**QGram: Grammar-Backed Static Analysis of Quantum Circuits**|Daniel Fortunato et.al.|[2612.08893](http://arxiv.org/abs/2612.08893)|null|
+|**2026-12-04**|**What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications**|Ayush Daga et.al.|[2612.07974](http://arxiv.org/abs/2612.07974)|null|
+|**2026-12-04**|**PredLock: a Static Code Analysis Framework for Detecting Database Deadlocks in CI/CD Pipelines**|Sadeem Alsudais et.al.|[2612.07643](http://arxiv.org/abs/2612.07643)|null|
+|**2026-12-04**|**Efficient Software Security Evaluation: A Human-in-the-Loop Approach**|Christian Banse et.al.|[2612.07335](http://arxiv.org/abs/2612.07335)|null|
+|**2026-12-04**|**A Probability-Based Static Analysis to Lower Overhead in Floating-Point Exception Detection in NVIDIA GPUs**|Alishba Gul et.al.|[2612.06994](http://arxiv.org/abs/2612.06994)|null|
+|**2026-12-03**|**SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection**|Run Hao et.al.|[2612.05531](http://arxiv.org/abs/2612.05531)|null|
+|**2026-12-03**|**PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications**|Xiarun Chen et.al.|[2612.05131](http://arxiv.org/abs/2612.05131)|null|
 |**2026-12-02**|**When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization**|Ayesha Shahzad et.al.|[2612.04270](http://arxiv.org/abs/2612.04270)|null|
 |**2026-12-02**|**Phase Transitions and Gravitational Waves from Breaking a Non-Abelian Dark Symmetry**|Joern Kersten et.al.|[2612.03636](http://arxiv.org/abs/2612.03636)|null|
 |**2026-12-01**|**A Stable Super-Orbital Clock in NGC 5907 ULX-1**|Nabil Brice et.al.|[2612.02837](http://arxiv.org/abs/2612.02837)|null|
-|**2026-12-01**|**Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug**|Xiaobo Chen et.al.|[2612.02421](http://arxiv.org/abs/2612.02421)|null|
-|**2026-12-01**|**Where Modal Logic Meets Machine Learning: Graph Neural Networks**|Antti Kuusito et.al.|[2612.02011](http://arxiv.org/abs/2612.02011)|null|
+|**2026-12-04**|**Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug**|Xiaobo Chen et.al.|[2612.02421](http://arxiv.org/abs/2612.02421)|null|
+|**2026-12-01**|**Where Modal Logic Meets Machine Learning: Graph Neural Networks**|Antti Kuusisto et.al.|[2612.02011](http://arxiv.org/abs/2612.02011)|null|
 |**2026-12-01**|**Evaluating Code Slop in Long-Horizon Coding Agents**|Shubham Gandhi et.al.|[2612.01914](http://arxiv.org/abs/2612.01914)|null|
-|**2026-12-01**|**Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?**|Yuesong Feng et.al.|[2612.01110](http://arxiv.org/abs/2612.01110)|null|
+|**2026-12-08**|**Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?**|Yuesong Feng et.al.|[2612.01110](http://arxiv.org/abs/2612.01110)|null|
 |**2026-12-01**|**Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents**|Shanquan Yang et.al.|[2612.00836](http://arxiv.org/abs/2612.00836)|null|
 |**2026-11-30**|**Positively curved submersion metrics on $S^2\times S^2$ through Cheeger deformations**|Leonardo F. Cavenaghi et.al.|[2612.00352](http://arxiv.org/abs/2612.00352)|null|
 |**2026-11-30**|**Recurrence Strikes Back: Efficient Neural Decoding Beyond Transformers**|Rostislav Gusev et.al.|[2612.00301](http://arxiv.org/abs/2612.00301)|null|
