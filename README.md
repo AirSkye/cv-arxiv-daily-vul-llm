@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.23
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -138,7 +138,7 @@
 |**2023-10-18**|**Large Language Model-Powered Smart Contract Vulnerability Detection: New Perspectives**|Sihao Hu et.al.|[2310.01152](http://arxiv.org/abs/2310.01152)|null|
 |**2025-10-15**|**K-ASTRO: Structure-Aware Adaptation of LLMs for Code Vulnerability Detection**|Yifan Zhang et.al.|[2208.08067](http://arxiv.org/abs/2208.08067)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 ## LLMVulData
 
@@ -225,12 +225,31 @@
 |**2023-06-06**|**Transformer-based Vulnerability Detection in Code at EditTime: Zero-shot, Few-shot, or Fine-tuning?**|Aaron Chan et.al.|[2306.01754](http://arxiv.org/abs/2306.01754)|null|
 |**2023-08-10**|**DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection**|Yizheng Chen et.al.|[2304.00409](http://arxiv.org/abs/2304.00409)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 ## VulDetect
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**VERA: Verified Evidence Retrieval and Alignment for RAG-based Vulnerability Detection**|Jingdong Zhang et.al.|[2612.36500](http://arxiv.org/abs/2612.36500)|null|
+|**2026-12-21**|**Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study**|Michele Lizzit et.al.|[2612.35982](http://arxiv.org/abs/2612.35982)|null|
+|**2026-12-21**|**Controlling spurious higher-order interactions in sampled time series via generator moment analysis**|Amin Akhshi et.al.|[2612.35502](http://arxiv.org/abs/2612.35502)|null|
+|**2026-12-21**|**PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization**|Zhijing Yang et.al.|[2612.35089](http://arxiv.org/abs/2612.35089)|null|
+|**2026-12-21**|**Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection**|Junaid Akram et.al.|[2612.34677](http://arxiv.org/abs/2612.34677)|null|
+|**2026-12-21**|**A Generative and CI-Oriented Approach to Code Impact Analysis for Database Schema Evolution**|Jesus García-Molina et.al.|[2612.34638](http://arxiv.org/abs/2612.34638)|null|
+|**2026-12-21**|**Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks**|Reemt Hinrichs et.al.|[2612.34637](http://arxiv.org/abs/2612.34637)|null|
+|**2026-12-21**|**SoK: How Smart Pointers Go Wrong - Risks to Spatial Memory Safety in Rust**|Rahul George et.al.|[2612.34246](http://arxiv.org/abs/2612.34246)|null|
+|**2026-12-21**|**M(IS)USE: Measuring Unrequested Data Access and Actions by Proactive AI Assistants**|Wanda Guo et.al.|[2612.33818](http://arxiv.org/abs/2612.33818)|null|
+|**2026-12-20**|**The Spatial Dynamics of Affordability: An Economic Model of Housing, Commuting, and Residential Mobility**|Shawn Berry et.al.|[2612.33594](http://arxiv.org/abs/2612.33594)|null|
+|**2026-12-20**|**Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study**|Farid Feyzi et.al.|[2612.33110](http://arxiv.org/abs/2612.33110)|null|
+|**2026-12-20**|**Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)**|Saadh Jawwadh et.al.|[2612.33093](http://arxiv.org/abs/2612.33093)|null|
+|**2026-12-19**|**Identifying Points Of Interest In Isfahan through Spatio-Temporal Hotspot Pattern Mining**|Abbas Azari et.al.|[2612.32265](http://arxiv.org/abs/2612.32265)|null|
+|**2026-12-19**|**Loud Alarms, Missed Bugs: How Expert Personas and Prompt Framing Skew LLM Vulnerability Detection**|Yang Lu et.al.|[2612.31867](http://arxiv.org/abs/2612.31867)|null|
+|**2026-12-18**|**Verifying Resource Leak Freedom in Collections of Resources**|Sascha Kehrli et.al.|[2612.31663](http://arxiv.org/abs/2612.31663)|null|
+|**2026-12-18**|**LibSeeker: Compilation Unit-Aware Library Identification for Statically Linked Binaries**|Marco D'Amico et.al.|[2612.31442](http://arxiv.org/abs/2612.31442)|null|
+|**2026-12-18**|**Beyond regulatory VaR: The impact of internal ES on portfolio selection**|Jascha Alexander et.al.|[2612.30892](http://arxiv.org/abs/2612.30892)|null|
+|**2026-12-18**|**Design and Implementation of a Multi-Level Compiler Infrastructure for Quantum Internet Programs running on the Qoala Runtime**|Sacha Bernheim et.al.|[2612.30850](http://arxiv.org/abs/2612.30850)|null|
+|**2026-12-18**|**DeeperSWE: Same Repository, Deeper Tasks for Coding Agents**|Sicong Li et.al.|[2612.30583](http://arxiv.org/abs/2612.30583)|null|
 |**2026-12-16**|**AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective**|Jincheng Wang et.al.|[2612.28485](http://arxiv.org/abs/2612.28485)|null|
 |**2026-12-17**|**ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio**|Ziliang Wang et.al.|[2612.28403](http://arxiv.org/abs/2612.28403)|null|
 |**2026-12-17**|**Monitorability in Multiplayer Partially Observable Stochastic Games**|Krishnendu Chatterjee et.al.|[2612.28241](http://arxiv.org/abs/2612.28241)|null|
@@ -247,9 +266,10 @@
 |**2026-12-14**|**From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing**|Asma Ben Ali et.al.|[2612.21797](http://arxiv.org/abs/2612.21797)|null|
 |**2026-12-12**|**Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack**|Md Wasiul Haque et.al.|[2612.19864](http://arxiv.org/abs/2612.19864)|null|
 |**2026-12-12**|**Right Verdict, Right Evidence: Evidence-Contract Post-Training for Vulnerability Detection**|Yihao Hu et.al.|[2612.19788](http://arxiv.org/abs/2612.19788)|null|
-|**2026-12-12**|**An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization**|Kazuma Yamasaki et.al.|[2612.19705](http://arxiv.org/abs/2612.19705)|null|
+|**2026-12-20**|**An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization**|Kazuma Yamasaki et.al.|[2612.19705](http://arxiv.org/abs/2612.19705)|null|
 |**2026-12-12**|**ShadowPatch: Taint-Guided Structural Evasion Against Vulnerability Detection Models**|Sabbir Rahman et.al.|[2612.19519](http://arxiv.org/abs/2612.19519)|null|
 |**2026-12-11**|**Bollobás-Scott bisections for maximum degree five**|Dmitrii Iarochkin et.al.|[2612.19394](http://arxiv.org/abs/2612.19394)|null|
+|**2026-12-19**|**Arbitrary-Mean Order-1/2 Tsallis, Symmetric Phi-Entropy, and Courtade-Kumar Stability on the Boolean Cube and Gaussian Space**|Linh V. H. Le et.al.|[2612.19222](http://arxiv.org/abs/2612.19222)|null|
 |**2026-12-11**|**Prototype Development and Initial Evaluation of an AST-Based Tool for Detecting the Year 2038 Problem**|Makoto Matsushita et.al.|[2612.18319](http://arxiv.org/abs/2612.18319)|null|
 |**2026-12-11**|**NLstep - an Open Source tool for simulating structural dynamic contact problems**|Malte Krack et.al.|[2612.18199](http://arxiv.org/abs/2612.18199)|null|
 |**2026-12-10**|**Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static Security Analysis and LLM Selectors in CI**|Mehzabin Sadat Aothoi et.al.|[2612.17523](http://arxiv.org/abs/2612.17523)|null|
@@ -1900,7 +1920,7 @@
 |**2013-05-17**|**Combining Static and Dynamic Analysis for Vulnerability Detection**|Sanjay Rawat et.al.|[1305.3883](http://arxiv.org/abs/1305.3883)|null|
 |**2008-12-11**|**Accelerated Data-Flow Analysis**|Jérôme Leroux et.al.|[0812.2011](http://arxiv.org/abs/0812.2011)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 ## FirmwareVulDetect
 
@@ -1949,7 +1969,7 @@
 |**2018-07-27**|**Neural Network-based Graph Embedding for Cross-Platform Binary Code Similarity Detection**|Xiaojun Xu et.al.|[1708.06525](http://arxiv.org/abs/1708.06525)|null|
 |**2017-02-17**|**On Ladder Logic Bombs in Industrial Control Systems**|Naman Govil et.al.|[1702.05241](http://arxiv.org/abs/1702.05241)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
