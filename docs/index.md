@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.23
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## LLMVulDetect
@@ -221,13 +221,21 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking**|Kaixuan Li et.al.|[2612.40696](http://arxiv.org/abs/2612.40696)|null|
+|**2026-12-24**|**GNNs, Logics, and Query Languages Compared**|Michael Benedikt et.al.|[2612.40320](http://arxiv.org/abs/2612.40320)|null|
+|**2026-12-24**|**Operational Environment Boundary Testing for Infrastructure as Code**|Junhee Lee et.al.|[2612.40155](http://arxiv.org/abs/2612.40155)|null|
+|**2026-12-23**|**EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback**|Vijayaraghavan Murali et.al.|[2612.39703](http://arxiv.org/abs/2612.39703)|null|
+|**2026-12-23**|**How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows**|Nithin Malireddy et.al.|[2612.39463](http://arxiv.org/abs/2612.39463)|null|
+|**2026-12-22**|**A Security Monitoring and Analysis Architecture for IoT**|Bernardo B. Zomer et.al.|[2612.37590](http://arxiv.org/abs/2612.37590)|null|
+|**2026-12-22**|**LoGiC: Long-Range Gradient Context for Low-Complexity Overfitted Image Compression**|Martin Benjak et.al.|[2612.37518](http://arxiv.org/abs/2612.37518)|null|
+|**2026-12-22**|**Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding**|Nicolás E. Díaz Ferreyra et.al.|[2612.37424](http://arxiv.org/abs/2612.37424)|null|
 |**2026-12-22**|**VERA: Verified Evidence Retrieval and Alignment for RAG-based Vulnerability Detection**|Jingdong Zhang et.al.|[2612.36500](http://arxiv.org/abs/2612.36500)|null|
 |**2026-12-21**|**Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study**|Michele Lizzit et.al.|[2612.35982](http://arxiv.org/abs/2612.35982)|null|
 |**2026-12-21**|**Controlling spurious higher-order interactions in sampled time series via generator moment analysis**|Amin Akhshi et.al.|[2612.35502](http://arxiv.org/abs/2612.35502)|null|
 |**2026-12-21**|**PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization**|Zhijing Yang et.al.|[2612.35089](http://arxiv.org/abs/2612.35089)|null|
 |**2026-12-21**|**Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection**|Junaid Akram et.al.|[2612.34677](http://arxiv.org/abs/2612.34677)|null|
 |**2026-12-21**|**A Generative and CI-Oriented Approach to Code Impact Analysis for Database Schema Evolution**|Jesus García-Molina et.al.|[2612.34638](http://arxiv.org/abs/2612.34638)|null|
-|**2026-12-21**|**Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks**|Reemt Hinrichs et.al.|[2612.34637](http://arxiv.org/abs/2612.34637)|null|
+|**2026-12-23**|**Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks**|Reemt Hinrichs et.al.|[2612.34637](http://arxiv.org/abs/2612.34637)|null|
 |**2026-12-21**|**SoK: How Smart Pointers Go Wrong - Risks to Spatial Memory Safety in Rust**|Rahul George et.al.|[2612.34246](http://arxiv.org/abs/2612.34246)|null|
 |**2026-12-21**|**M(IS)USE: Measuring Unrequested Data Access and Actions by Proactive AI Assistants**|Wanda Guo et.al.|[2612.33818](http://arxiv.org/abs/2612.33818)|null|
 |**2026-12-20**|**The Spatial Dynamics of Affordability: An Economic Model of Housing, Commuting, and Residential Mobility**|Shawn Berry et.al.|[2612.33594](http://arxiv.org/abs/2612.33594)|null|
@@ -240,7 +248,7 @@ layout: default
 |**2026-12-18**|**Beyond regulatory VaR: The impact of internal ES on portfolio selection**|Jascha Alexander et.al.|[2612.30892](http://arxiv.org/abs/2612.30892)|null|
 |**2026-12-18**|**Design and Implementation of a Multi-Level Compiler Infrastructure for Quantum Internet Programs running on the Qoala Runtime**|Sacha Bernheim et.al.|[2612.30850](http://arxiv.org/abs/2612.30850)|null|
 |**2026-12-18**|**DeeperSWE: Same Repository, Deeper Tasks for Coding Agents**|Sicong Li et.al.|[2612.30583](http://arxiv.org/abs/2612.30583)|null|
-|**2026-12-16**|**AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective**|Jincheng Wang et.al.|[2612.28485](http://arxiv.org/abs/2612.28485)|null|
+|**2026-12-23**|**AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective**|Jincheng Wang et.al.|[2612.28485](http://arxiv.org/abs/2612.28485)|null|
 |**2026-12-17**|**ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio**|Ziliang Wang et.al.|[2612.28403](http://arxiv.org/abs/2612.28403)|null|
 |**2026-12-17**|**Monitorability in Multiplayer Partially Observable Stochastic Games**|Krishnendu Chatterjee et.al.|[2612.28241](http://arxiv.org/abs/2612.28241)|null|
 |**2026-12-16**|**zapOS: A Framework for OS Evolution**|Aneesh Durg et.al.|[2612.26896](http://arxiv.org/abs/2612.26896)|null|
@@ -251,7 +259,7 @@ layout: default
 |**2026-12-15**|**Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios**|Fabian Konstantinidis et.al.|[2612.25028](http://arxiv.org/abs/2612.25028)|null|
 |**2026-12-15**|**Selectable In-Pointer ECC Hardening for FreeRTOS**|Luca Mannella et.al.|[2612.25002](http://arxiv.org/abs/2612.25002)|null|
 |**2026-12-14**|**VulDelta: Difference-Centric Pairwise Vulnerability Detection via Joint Role Attribution**|Wenjing Cai et.al.|[2612.23102](http://arxiv.org/abs/2612.23102)|null|
-|**2026-12-14**|**Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw**|Chijin Zhou et.al.|[2612.23098](http://arxiv.org/abs/2612.23098)|null|
+|**2026-12-23**|**Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw**|Chijin Zhou et.al.|[2612.23098](http://arxiv.org/abs/2612.23098)|null|
 |**2026-12-14**|**VSGuard: Catching Malicious IDE Extensions via Causal Provenance and Virtual-Time Detonation**|Minh-Tien Truong et.al.|[2612.22547](http://arxiv.org/abs/2612.22547)|null|
 |**2026-12-14**|**From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing**|Asma Ben Ali et.al.|[2612.21797](http://arxiv.org/abs/2612.21797)|null|
 |**2026-12-12**|**Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack**|Md Wasiul Haque et.al.|[2612.19864](http://arxiv.org/abs/2612.19864)|null|
